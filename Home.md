@@ -17,3 +17,7 @@ We recommend building Cassabon with Go 1.5 or greater.
 [[Configuring Cassandra|Configuring Cassandra]]
 
 [[Configuring Cassabon|Configuring Cassabon]]
+
+[[Configuring graphite-web|Configuring graphite-web]]
+
+[[Configuring graphite-api|Configuring graphite-api]]
