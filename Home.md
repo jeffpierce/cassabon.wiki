@@ -13,5 +13,7 @@ We recommend building Cassabon with Go 1.5 or greater.
 ## Configuration
 
 [[Configuring ElasticSearch|Configuring ElasticSearch]]
+
 [[Configuring Cassandra|Configuring Cassandra]]
+
 [[Configuring Cassabon|Configuring Cassabon]]
