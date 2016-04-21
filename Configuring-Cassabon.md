@@ -77,3 +77,9 @@ Cassabon uses Elasticsearch to index the paths of the stats that it stores.  The
 
 * ``baseurl`` is the URL of the ElasticSearch server, like ``http://localhost:9200``.
 * ``index`` is the name of the index that Cassabon will use.  If ``-bootstrap`` is specified at runtime, Cassabon will create the index and provide the proper mapping for it. 
+
+### Rollups
+
+Rollups define the resolution, the time period for that resolution, and the aggregation method to use when rolling up received stats.
+
+Rollups are defined for a set of regex matches, with a default resolution being provided last.  If a stat comes in and the OID does not match any of the regexes provided, it will be rolled up according to the default.  Please look at the [example yaml file](https://github.com/jeffpierce/cassabon/blob/master/config/cassabon.yaml.template) for an example configuration.
