@@ -14,6 +14,6 @@ We recommend building Cassabon with Go 1.5 or greater.
 
 [[Configuring Cassabon|Configuring Cassabon]]
 
-[[Configuring graphite-web|Configuring graphite-web]]
+## Using the Cyanite finder
 
-[[Configuring graphite-api|Configuring graphite-api]]
+If you'll be using graphite-api or graphite-web to view stats stored in Cassabon, you'll need to install [graphite-cyanite](https://github.com/brutasse/graphite-cyanite) and edit the finders as described in the linked readme file.
