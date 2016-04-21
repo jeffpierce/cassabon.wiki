@@ -43,7 +43,8 @@ The carbon portion of the cassabon.yaml file defines how Cassabon clusters toget
  * ``udptimeout`` defines the UDP timeout period.
 * ``peers`` is a hash of two strings. The key is a ID string that can be easily sorted on, such as ``"A"`` or ``"AAA"``.  The value is the address and port that the Cassabon server assigned that ID.  If A was at 10.0.0.1, and B was at 10.0.0.2, the ``peers`` list on both would servers would look like:
 
-```peers:
+```
+peers:
     "A": "10.0.0.1:2003"
     "B": "10.0.0.2:2003"
 ```
